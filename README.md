@@ -8,7 +8,7 @@ React Native (Expo) ve ilişkisel SQLite veritabanı mimarisi kullanılarak geli
 
 | Açılış & Uçuş Arama | Sefer Listesi | Koltuk Seçimi | Dijital Biniş Kartı |
 | :---: | :---: | :---: | :---: |
-| <img src="./1-splash.png" width="180" /> | <img src="./2-search.png" width="180" /> | <img src="./3-seats.png" width="180" /> | <img src="./4-ticket.png" width="180" /> |
+| <img src="./splash.png" width="180" /> | <img src="./search.png" width="180" /> | <img src="./seats.png" width="180" /> | <img src="./ticket.png" width="180" /> |
 
 ## ✨ Öne Çıkan Özellikler
 * **İlişkisel SQLite Veritabanı (`expo-sqlite`):** `ILLER`, `HAVAYOLU_FIRMALARI`, `UCAK_SEFERLERI` ve `REZERVASYONLAR` tabloları (`FOREIGN KEY` ilişkili) ile cihaz üzerinde kalıcı veri yönetimi.

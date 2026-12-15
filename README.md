@@ -26,7 +26,7 @@ React Native (Expo) ve ilişkisel SQLite veritabanı mimarisi kullanılarak geli
 
 ```bash
 # 1. Repoyu klonlayın
-git clone [https://github.com/KULLANICI_ADIN/SkyRoute-Airlines-Mobile-App.git](https://github.com/KULLANICI_ADIN/SkyRoute-Airlines-Mobile-App.git)
+git clone [https://github.com/laletekkanat/SkyRoute-Airlines-Mobile-App.git](https://github.com/laletekkanat/SkyRoute-Airlines-Mobile-App.git)
 
 # 2. Proje dizinine girin ve bağımlılıkları yükleyin
 cd SkyRoute-Airlines-Mobile-App
